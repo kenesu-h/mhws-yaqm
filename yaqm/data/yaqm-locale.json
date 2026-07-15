@@ -1,0 +1,130 @@
+{
+    "jp-JP": {
+        "ITEM_BOX": "アイテムボックス",
+        "DINING_MENU": "食事場"
+    },
+    "en-GB": {
+        "ITEM_BOX": "Item Box",
+        "DINING_MENU": "Canteen"
+    },
+    "fr-FR": {
+        "ITEM_BOX": "Coffre à objets",
+        "DINING_MENU": "Cantine"
+    },
+    "it-IT": {
+        "ITEM_BOX": "Cassa oggetti",
+        "DINING_MENU": "Mensa"
+    },
+    "de-DE": {
+        "ITEM_BOX": "Objektbox",
+        "DINING_MENU": "Kantine"
+    },
+    "es-ES": {
+        "ITEM_BOX": "Baúl de objetos",
+        "DINING_MENU": "Cantina"
+    },
+    "ru-RU": {
+        "ITEM_BOX": "Ящик для предметов",
+        "DINING_MENU": "Столовая"
+    },
+    "pl-PL": {
+        "ITEM_BOX": "Skrzynia na przedmioty",
+        "DINING_MENU": "Stołówka"
+    },
+    "nl-NL": {
+        "ITEM_BOX": "Itembox",
+        "DINING_MENU": "Kantine"
+    },
+    "pt-PT": {
+        "ITEM_BOX": "Baú de Itens",
+        "DINING_MENU": "Cantina"
+    },
+    "pt-BR": {
+        "ITEM_BOX": "Baú de Itens",
+        "DINING_MENU": "Cantina"
+    },
+    "ko-KR": {
+        "ITEM_BOX": "아이템 박스",
+        "DINING_MENU": "식당"
+    },
+    "zh-HK": {
+        "ITEM_BOX": "道具箱",
+        "DINING_MENU": "用餐區"
+    },
+    "zh-CN": {
+        "ITEM_BOX": "道具箱",
+        "DINING_MENU": "用餐地区"
+    },
+    "fi-FI": {
+        "ITEM_BOX": "Tavaralaatikko",
+        "DINING_MENU": "Kantiini"
+    },
+    "sv-SE": {
+        "ITEM_BOX": "Föremålskista",
+        "DINING_MENU": "Kantin"
+    },
+    "da-DK": {
+        "ITEM_BOX": "Genstandsboks",
+        "DINING_MENU": "Kantine"
+    },
+    "no-NO": {
+        "ITEM_BOX": "Gjenstandsboks",
+        "DINING_MENU": "Kantine"
+    },
+    "cs-CZ": {
+        "ITEM_BOX": "Truhla na předměty",
+        "DINING_MENU": "Jídelna"
+    },
+    "hu-HU": {
+        "ITEM_BOX": "Tárgydoboz",
+        "DINING_MENU": "Kantin"
+    },
+    "sk-SK": {
+        "ITEM_BOX": "Bedňa na predmety",
+        "DINING_MENU": "Jedáleň"
+    },
+    "ar-EG": {
+        "ITEM_BOX": "صندوق العناصر",
+        "DINING_MENU": "المقصف"
+    },
+    "tr-TR": {
+        "ITEM_BOX": "Eşya Sandığı",
+        "DINING_MENU": "Kantin"
+    },
+    "bg-BG": {
+        "ITEM_BOX": "Сандък за предмети",
+        "DINING_MENU": "Столова"
+    },
+    "el-GR": {
+        "ITEM_BOX": "Κουτί αντικειμένων",
+        "DINING_MENU": "Καντίνα"
+    },
+    "ro-RO": {
+        "ITEM_BOX": "Lada cu obiecte",
+        "DINING_MENU": "Cantină"
+    },
+    "th-TH": {
+        "ITEM_BOX": "กล่องไอเทม",
+        "DINING_MENU": "โรงอาหาร"
+    },
+    "uk-UA": {
+        "ITEM_BOX": "Ящик для предметів",
+        "DINING_MENU": "Їдальня"
+    },
+    "vi-VN": {
+        "ITEM_BOX": "Hộp vật phẩm",
+        "DINING_MENU": "Căng tin"
+    },
+    "id-ID": {
+        "ITEM_BOX": "Kotak Item",
+        "DINING_MENU": "Kantin"
+    },
+    "hi-IN": {
+        "ITEM_BOX": "वस्तु पेटी",
+        "DINING_MENU": "कैंटीन"
+    },
+    "es-MX": {
+        "ITEM_BOX": "Baúl de objetos",
+        "DINING_MENU": "Cantina"
+    }
+}
